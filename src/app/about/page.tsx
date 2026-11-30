@@ -244,7 +244,7 @@ export default function AboutPage() {
 
           <div className="relative">
             <p className="mb-2 text-[10px] font-bold uppercase tracking-widest text-[#DDA72D]">
-              Take the Next Step
+              Take the Next Step 
             </p>
 
             <h2 className="relative z-10 text-xl font-extrabold leading-tight !text-white sm:text-2xl lg:text-3xl">
