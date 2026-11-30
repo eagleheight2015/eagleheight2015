@@ -121,28 +121,19 @@ const Footer = () => {
                 </p>
               </div>
 
-              <Link href="tel:+211922436922" className="flex w-fit items-center">
+              <Link href="tel:+211911967874" className="flex w-fit items-center">
                 <Icon
                   icon="solar:phone-bold"
                   className="me-3 inline-block shrink-0 text-2xl text-[#DDA72D]"
                 />
                 <p className="text-sm text-slate-300 transition hover:text-[#DDA72D]">
-                  +211 922 436 922
+                  +211 911 967 874
                 </p>
               </Link>
 
-              <Link href="tel:+211914841385" className="flex w-fit items-center">
-                <Icon
-                  icon="solar:phone-bold"
-                  className="me-3 inline-block shrink-0 text-2xl text-[#DDA72D]"
-                />
-                <p className="text-sm text-slate-300 transition hover:text-[#DDA72D]">
-                  +211 914 841 385
-                </p>
-              </Link>
 
               <Link
-                href="mailto:eagleheight2015@gmail.com"
+                href="mailto:contact@eagleheighttech.com"
                 className="flex w-fit items-center"
               >
                 <Icon
@@ -150,7 +141,7 @@ const Footer = () => {
                   className="me-3 inline-block shrink-0 text-2xl text-[#DDA72D]"
                 />
                 <p className="break-all text-sm text-slate-300 transition hover:text-[#DDA72D]">
-                  eagleheight2015@gmail.com
+                  contact@eagleheighttech.com
                 </p>
               </Link>
             </div>

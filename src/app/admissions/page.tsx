@@ -304,11 +304,9 @@ Additional Information: ${form.message}
                     <div>
                       <p className="text-xs text-gray-500">Phone</p>
                       <p className="mt-1 text-sm font-semibold text-[#0B2345]">
-                        +211 922 436 922
+                        +211 911 967 874
                       </p>
-                      <p className="mt-1 text-sm font-semibold text-[#0B2345]">
-                        +211 914 841 385
-                      </p>
+
                     </div>
                   </div>
 
@@ -317,7 +315,7 @@ Additional Information: ${form.message}
                     <div>
                       <p className="text-xs text-gray-500">Email</p>
                       <p className="mt-1 break-all text-sm font-semibold text-[#0B2345]">
-                        eagleheight2015@gmail.com
+                        contact@eagleheighttech.com
                       </p>
                     </div>
                   </div>

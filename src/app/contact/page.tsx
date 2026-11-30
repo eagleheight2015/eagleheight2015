@@ -21,8 +21,7 @@ const contactDetails: ContactItem[] = [
     icon: "solar:phone-linear",
     title: "Call Us",
     details: [
-      { text: "+211 922 436 922", href: "tel:+211922436922" },
-      { text: "+211 914 841 385", href: "tel:+211914841385" },
+      { text: "+211 911 967 874", href: "tel:+211911967874" },
     ],
   },
   {
@@ -30,8 +29,8 @@ const contactDetails: ContactItem[] = [
     title: "Email Us",
     details: [
       {
-        text: "eagleheight2015@gmail.com",
-        href: "mailto:eagleheight2015@gmail.com",
+        text: "contact@eagleheighttech.com",
+        href: "mailto:contact@eagleheighttech.com",
       },
     ],
   },
