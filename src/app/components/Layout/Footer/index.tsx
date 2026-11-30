@@ -29,24 +29,24 @@ const footerLinks = [
 
 const Footer = () => {
   return (
-    <footer className="bg-[#0B2345] pt-10 text-white">
+    <footer className="bg-[#0B2345] pt-7 text-white sm:pt-9 lg:pt-10">
       <div className="container">
-        <div className="grid grid-cols-1 gap-12 pb-10 sm:grid-cols-6 sm:gap-12 md:gap-16 lg:gap-20">
+        <div className="grid grid-cols-1 gap-7 pb-7 sm:grid-cols-2 sm:gap-8 lg:grid-cols-12 lg:gap-8 lg:pb-9">
 
           {/* Institute information */}
-          <div className="col-span-2">
-            <div className="mb-8">
+          <div className="sm:col-span-2 lg:col-span-4">
+            <div className="mb-4">
               <Link href="/" className="inline-block">
-                <span className="block text-xl font-bold leading-tight text-[#DDA72D]">
+                <span className="block text-lg font-bold leading-tight text-[#DDA72D] sm:text-xl">
                   Eagle&apos;s Height
                 </span>
-                <span className="mt-1 block text-xs font-medium tracking-wide text-white">
+                <span className="mt-1 block text-[9px] font-medium tracking-wide text-white sm:text-[10px]">
                   INSTITUTE FOR SCIENCE & ADVANCED TECHNOLOGY
                 </span>
               </Link>
             </div>
 
-            <p className="mb-7 max-w-sm text-sm leading-7 text-slate-300">
+            <p className="mb-4 max-w-sm text-xs leading-6 text-slate-300 sm:text-sm">
               Eagle&apos;s Height Institute for Science & Advanced
               Technology is committed to helping students develop
               practical skills, improve their knowledge and prepare
@@ -54,13 +54,13 @@ const Footer = () => {
             </p>
 
             {/* Social media */}
-            <div className="flex items-center gap-5">
+            <div className="flex items-center gap-4">
               <Link
                 href="https://facebook.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Facebook"
-                className="text-2xl text-slate-300 transition hover:text-[#DDA72D]"
+                className="text-xl text-slate-300 transition hover:text-[#DDA72D]"
               >
                 <Icon icon="tabler:brand-facebook" />
               </Link>
@@ -70,7 +70,7 @@ const Footer = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram"
-                className="text-2xl text-slate-300 transition hover:text-[#DDA72D]"
+                className="text-xl text-slate-300 transition hover:text-[#DDA72D]"
               >
                 <Icon icon="tabler:brand-instagram" />
               </Link>
@@ -78,20 +78,20 @@ const Footer = () => {
           </div>
 
           {/* Footer navigation */}
-          <div className="col-span-2">
-            <div className="flex flex-wrap gap-12 lg:gap-16">
+          <div className="sm:col-span-2 lg:col-span-5">
+            <div className="grid grid-cols-2 gap-5 sm:gap-8">
               {footerLinks.map((group) => (
                 <div key={group.section}>
-                  <p className="mb-7 text-lg font-semibold text-white">
+                  <p className="mb-4 text-sm font-semibold text-white sm:text-base">
                     {group.section}
                   </p>
 
-                  <ul>
+                  <ul className="space-y-2.5">
                     {group.links.map((item) => (
-                      <li key={item.label} className="mb-4">
+                      <li key={item.label}>
                         <Link
                           href={item.href}
-                          className="text-sm font-normal text-slate-300 transition hover:text-[#DDA72D]"
+                          className="text-xs text-slate-300 transition hover:text-[#DDA72D] sm:text-sm"
                         >
                           {item.label}
                         </Link>
@@ -104,33 +104,35 @@ const Footer = () => {
           </div>
 
           {/* Contact information */}
-          <div className="col-span-2 sm:col-span-6 md:col-span-2">
-            <p className="mb-8 text-lg font-semibold text-white">
+          <div className="sm:col-span-2 lg:col-span-3">
+            <p className="mb-4 text-sm font-semibold text-white sm:text-base">
               Contact Information
             </p>
 
-            <div className="flex flex-col gap-7">
+            <div className="flex flex-col gap-4">
               <div className="flex items-start">
                 <Icon
                   icon="solar:point-on-map-perspective-bold"
-                  className="me-3 inline-block shrink-0 text-2xl text-[#DDA72D]"
+                  className="me-2 mt-0.5 shrink-0 text-lg text-[#DDA72D]"
                 />
-                <p className="text-sm leading-7 text-slate-300">
+                <p className="text-xs leading-6 text-slate-300 sm:text-sm">
                   Gurei South Block (2), Along Red Cross Road,
                   Afri-sale, Juba, South Sudan.
                 </p>
               </div>
 
-              <Link href="tel:+211911967874" className="flex w-fit items-center">
+              <Link
+                href="tel:+211911967874"
+                className="flex w-fit items-center"
+              >
                 <Icon
                   icon="solar:phone-bold"
-                  className="me-3 inline-block shrink-0 text-2xl text-[#DDA72D]"
+                  className="me-2 shrink-0 text-lg text-[#DDA72D]"
                 />
-                <p className="text-sm text-slate-300 transition hover:text-[#DDA72D]">
+                <p className="text-xs text-slate-300 transition hover:text-[#DDA72D] sm:text-sm">
                   +211 911 967 874
                 </p>
               </Link>
-
 
               <Link
                 href="mailto:contact@eagleheighttech.com"
@@ -138,9 +140,9 @@ const Footer = () => {
               >
                 <Icon
                   icon="solar:mailbox-bold"
-                  className="me-3 inline-block shrink-0 text-2xl text-[#DDA72D]"
+                  className="me-2 shrink-0 text-lg text-[#DDA72D]"
                 />
-                <p className="break-all text-sm text-slate-300 transition hover:text-[#DDA72D]">
+                <p className="break-all text-xs text-slate-300 transition hover:text-[#DDA72D] sm:text-sm">
                   contact@eagleheighttech.com
                 </p>
               </Link>
@@ -149,23 +151,23 @@ const Footer = () => {
         </div>
 
         {/* Copyright */}
-        <div className="mt-10 border-t border-white/15 py-5 lg:flex lg:items-center lg:justify-between">
-          <p className="text-center text-sm font-normal text-slate-400 lg:text-start">
+        <div className="border-t border-white/15 py-4 sm:flex sm:items-center sm:justify-between">
+          <p className="text-center text-[11px] text-slate-400 sm:text-left sm:text-xs">
             © {new Date().getFullYear()} Eagle&apos;s Height Institute.
             All Rights Reserved.
           </p>
 
-          <div className="mt-5 flex justify-center gap-5 lg:mt-0">
+          <div className="mt-3 flex justify-center gap-3 sm:mt-0 sm:gap-4">
             <Link
               href="/privacy-policy"
-              className="border-r border-white/20 pr-5 text-sm text-slate-400 transition hover:text-[#DDA72D]"
+              className="border-r border-white/20 pr-3 text-[11px] text-slate-400 transition hover:text-[#DDA72D] sm:pr-4 sm:text-xs"
             >
               Privacy Policy
             </Link>
 
             <Link
               href="/terms"
-              className="text-sm text-slate-400 transition hover:text-[#DDA72D]"
+              className="text-[11px] text-slate-400 transition hover:text-[#DDA72D] sm:text-xs"
             >
               Terms & Conditions
             </Link>
